@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: CoPath Privacy Policy
+    url: https://vaidlabs.github.io/CoPath-Docs/privacy/
+    about: Review how CoPath handles data before opening an issue.
