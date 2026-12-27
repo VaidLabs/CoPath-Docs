@@ -47,12 +47,20 @@
 
     <section>
       <h2>Copy Path does not appear</h2>
-      <ul>
-        <li>Open CoPath and select <strong>Open Extension Settings</strong>.</li>
-        <li>Confirm the CoPath Finder Extension is enabled.</li>
-        <li>Relaunch Finder, then try again.</li>
-        <li>If needed, disable and re-enable the extension once.</li>
-      </ul>
+      <p>Open System Settings &gt; General &gt; Login Items &amp; Extensions &gt; Finder Extensions and turn on CoPath. <strong>Open Extension Settings</strong> in CoPath takes you there.</p>
+      <p>If Copy Path is still missing from the right-click menu, follow these steps. The <strong>Menu Missing?</strong> button in CoPath shows them too.</p>
+      <ol>
+        <li>In Finder Extensions, turn CoPath off and then on again.</li>
+        <li>Relaunch Finder: open the Apple menu, choose <strong>Force Quit</strong>, select <strong>Finder</strong>, then click <strong>Relaunch</strong>. Finder windows may close and reopen. Your files are not affected.</li>
+        <li>Right-click a file in Finder again.</li>
+        <li>If the menu is still missing, log out of your Mac and log back in.</li>
+      </ol>
+      <p>The app's enabled indicator reports the macOS setting; it cannot guarantee that Finder is displaying the menu. CoPath's main window does not need to stay open for path copying.</p>
+    </section>
+
+    <section>
+      <h2>iCloud and other cloud-synced folders</h2>
+      <p>Finder may suppress Finder Sync menu items in iCloud-managed and other cloud-synced folders even when the extension is enabled. Use <strong>Copy Path (Cloud Folders)</strong> in the right-click menu (or its <strong>Services</strong> submenu) in these locations. This fallback uses the same copy-format preferences and does not require moving files or turning off iCloud. Relaunching Finder does not remove this macOS limitation.</p>
     </section>
 
     <section>
